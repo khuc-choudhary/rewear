@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" width="600" height="640">
+<defs><pattern id="p" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="scale(3.2)"><rect width="30" height="30" fill="#1E3A5F"/><g fill="#B23A2E"><circle cx="15" cy="15" r="3"/><circle cx="15" cy="8" r="3.2" opacity=".85"/><circle cx="15" cy="22" r="3.2" opacity=".85"/><circle cx="8" cy="15" r="3.2" opacity=".85"/><circle cx="22" cy="15" r="3.2" opacity=".85"/><circle cx="0" cy="0" r="1.6"/><circle cx="30" cy="30" r="1.6"/><circle cx="30" cy="0" r="1.6"/><circle cx="0" cy="30" r="1.6"/></g></pattern>
+<linearGradient id="fold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".5" stop-color="#000" stop-opacity=".25"/><stop offset=".56" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity=".15"/></linearGradient>
+<filter id="ds"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity=".25"/></filter></defs>
+<rect width="600" height="640" fill="url(#p)"/>
+<rect width="600" height="640" fill="url(#fold)"/>
+<path d="M-20 204.8 Q300 140.8 620 230.39999999999998" fill="none" stroke="rgb(17,32,52)" stroke-width="3" stroke-dasharray="10 8" opacity=".8"/>
+<g transform="translate(350 310) rotate(-6)" filter="url(#ds)">
+<path d="M0 20 Q0 0 20 0 L170 0 Q190 0 190 20 L190 250 Q190 270 170 270 L20 270 Q0 270 0 250 Z" fill="#FBF8F3"/>
+<circle cx="95" cy="28" r="9" fill="#EAE2D3" stroke="#1F3D2B" stroke-width="2"/>
+<path d="M95 19 Q80 -60 140 -110" fill="none" stroke="#1F3D2B" stroke-width="2"/>
+<text x="95" y="86" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#1F3D2B" font-style="italic">Handloom</text>
+<line x1="24" y1="108" x2="166" y2="108" stroke="#1F3D2B" stroke-opacity=".25"/>
+<text x="95" y="150" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3" fill="#1F3D2B" opacity=".7">SIZE</text>
+<text x="95" y="186" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1F3D2B">Free Size</text>
+<text x="95" y="232" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#A9502F">Cotton</text>
+</g></svg>

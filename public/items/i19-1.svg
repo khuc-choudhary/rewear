@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" width="600" height="700">
+<defs><pattern id="p" width="26" height="26" patternUnits="userSpaceOnUse"><rect width="26" height="26" fill="#1F3D2B"/><path d="M13 3 L23 13 L13 23 L3 13 Z" fill="none" stroke="#C9A445" stroke-width="1.6"/><circle cx="13" cy="13" r="2.4" fill="#C9A445"/></pattern>
+<linearGradient id="shade" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".18"/><stop offset=".45" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<filter id="ds" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#1F3D2B" flood-opacity=".22"/></filter></defs>
+<rect width="600" height="700" fill="#F2D58A"/>
+<rect width="600" height="700" fill="url(#glow)"/>
+<path d="M72 210 Q120 56 300 84 Q516 98.00000000000001 528 315 Q552 574 330 602 Q84.00000000000001 630 60 420 Z" fill="#fff" opacity=".28"/>
+<ellipse cx="300" cy="654.96" rx="218.4" ry="14" fill="#1F3D2B" opacity=".12"/>
+<g transform="translate(48 63.60000000000002) scale(1.68)"><path d="M150 46 L150 24 Q150 10 162 10 Q176 10 175 24" fill="none" stroke="#3A3A36" stroke-width="4" stroke-linecap="round"/><path d="M84 66 L150 40 L216 66" fill="none" stroke="#7A5B3A" stroke-width="7" stroke-linecap="round"/>
+<g filter="url(#ds)"><path d="M100 50 L130 40 L170 40 L200 50 L234 86 L262 300 L236 306 L210 146 L212 324 L88 324 L90 146 L64 306 L38 300 L66 86 Z" fill="url(#p)" stroke="rgb(17,34,24)" stroke-width="2.4" stroke-linejoin="round"/></g>
+<path d="M100 50 L130 40 L170 40 L200 50 L234 86 L262 300 L236 306 L210 146 L212 324 L88 324 L90 146 L64 306 L38 300 L66 86 Z" fill="url(#shade)"/>
+<path d="M130 40 L150 150 L170 40" fill="rgba(0,0,0,.28)"/><path d="M130 40 L114 70 L134 96 L150 150 M170 40 L186 70 L166 96 L150 150" fill="none" stroke="rgb(17,34,24)" stroke-width="2.5"/><path d="M150 150 V324" stroke="rgb(17,34,24)" stroke-width="2.5"/><rect x="100" y="200" width="36" height="40" rx="4" fill="none" stroke="rgb(17,34,24)" stroke-width="2"/><rect x="164" y="200" width="36" height="40" rx="4" fill="none" stroke="rgb(17,34,24)" stroke-width="2"/><path d="M88 306 H212" stroke="rgb(17,34,24)" stroke-width="2" stroke-dasharray="4 4"/>
+</g></svg>

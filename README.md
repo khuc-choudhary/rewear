@@ -9,7 +9,7 @@
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-Auth_·_DB_·_Realtime-A8B89A?logo=supabase">
 </p>
 
-<p align="center"><b>Live demo:</b> <i>coming soon</i></p>
+<p align="center"><b>Live demo:</b> <a href="https://rewear-murex-eight.vercel.app">rewear-murex-eight.vercel.app</a></p>
 
 An earthy-editorial marketplace where people give clothes a second life.
 Built with **Next.js 14 (App Router) · TypeScript · Tailwind · shadcn/ui-style components · Framer Motion · GSAP ScrollTrigger · Lenis · Supabase**.

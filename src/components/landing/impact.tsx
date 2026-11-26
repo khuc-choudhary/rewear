@@ -5,7 +5,6 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { CloudOff, Droplets, Shirt } from "lucide-react";
 import { CountUp } from "@/components/motion/count-up";
-import { Star } from "@/components/layout/doodles";
 import { PLATFORM_IMPACT } from "@/lib/mock";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -64,7 +63,6 @@ export function Impact() {
             ))}
           </dl>
         </div>
-        <Star className="absolute right-[30%] top-10 h-6 w-6 animate-spin-slow text-terracotta" />
       </div>
     </section>
   );

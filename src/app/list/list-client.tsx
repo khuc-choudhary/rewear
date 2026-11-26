@@ -11,7 +11,6 @@ import { Slider } from "@/components/ui/slider";
 import { ItemCard } from "@/components/items/item-card";
 import { MODE_ICON } from "@/components/items/badges";
 import { fireConfetti } from "@/components/motion/confetti";
-import { Star } from "@/components/layout/doodles";
 import { createItem, demoMe, type NewItemInput } from "@/lib/api";
 import { getState } from "@/lib/store";
 import { CATEGORIES, CITIES, CONDITIONS, GENDERS, MODES, RECOIN_RULES, SIZES } from "@/lib/constants";
@@ -436,7 +435,6 @@ export function ListClient() {
               <div className="grid items-start gap-10 md:grid-cols-[300px_1fr]">
                 <div className="relative">
                   <ItemCard item={previewItem} />
-                  <Star className="absolute -right-4 -top-4 h-10 w-10 animate-spin-slow text-terracotta" />
                 </div>
                 <div>
                   <h3 className="font-display text-4xl">Looking good!</h3>

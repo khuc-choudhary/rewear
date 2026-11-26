@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight, Quote } from "lucide-react";
 import { MaskText, FadeUp } from "@/components/motion/reveal";
 import { Magnetic } from "@/components/motion/magnetic";
-import { Arrow, Sparkle, Squiggle, Star } from "@/components/layout/doodles";
+import { Arrow, Squiggle } from "@/components/layout/doodles";
 import { ModeChip } from "@/components/items/badges";
 import { Button } from "@/components/ui/button";
 import { TESTIMONIALS } from "@/lib/mock";
@@ -67,8 +67,6 @@ export function FinalCTA() {
             </Magnetic>
           </div>
         </div>
-        <Star className="absolute left-[46%] top-10 h-8 w-8 animate-spin-slow" />
-        <Sparkle className="absolute bottom-10 right-[40%] h-8 w-8" />
       </div>
     </section>
   );

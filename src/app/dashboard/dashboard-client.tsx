@@ -9,7 +9,7 @@ import { Button } from "@/components/ui/button";
 import { ModeChip } from "@/components/items/badges";
 import { ItemCard, PriceTag } from "@/components/items/item-card";
 import { EmptyState } from "@/components/layout/empty-state";
-import { Squiggle, Star } from "@/components/layout/doodles";
+import { Squiggle } from "@/components/layout/doodles";
 import { getCurrentUser, getMyDashboard, signOut } from "@/lib/api";
 import { totalImpact } from "@/lib/eco";
 import { DEMO_ME, ITEMS, ORDERS } from "@/lib/mock";
@@ -62,7 +62,6 @@ function EcoMeter({ water, co2, items }: { water: number; co2: number; items: nu
           <p className="mt-4 text-sm text-cream/70">That’s about {(water / 3 / 365).toFixed(1)} years of drinking water for one person.</p>
         </div>
       </div>
-      <Star className="absolute right-6 top-6 h-6 w-6 animate-spin-slow text-terracotta" />
     </div>
   );
 }

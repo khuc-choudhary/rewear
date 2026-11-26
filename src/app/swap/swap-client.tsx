@@ -10,7 +10,6 @@ import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
 import { EmptyState } from "@/components/layout/empty-state";
 import { fireConfetti } from "@/components/motion/confetti";
-import { Star } from "@/components/layout/doodles";
 import { likeSwap, listItems, skipSwap } from "@/lib/api";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { ITEMS } from "@/lib/mock";
@@ -95,7 +94,6 @@ function MatchModal({ match, onClose }: { match: Match | null; onClose: () => vo
       <DialogContent className="max-w-md overflow-hidden border-0 bg-forest text-center text-cream">
         {match && (
           <>
-            <Star className="absolute left-8 top-8 h-8 w-8 animate-spin-slow text-butter" />
             <DialogTitle className="mt-4 text-6xl">
               It’s a <span className="italic text-butter">Match!</span>
             </DialogTitle>

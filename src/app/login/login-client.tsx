@@ -7,7 +7,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Loader2, Sparkles } from "lucide-react";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
-import { Logo, Squiggle, Star } from "@/components/layout/doodles";
+import { Logo, Squiggle } from "@/components/layout/doodles";
 import { signInWithGoogle } from "@/lib/api";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { cn } from "@/lib/utils";
@@ -56,7 +56,6 @@ export function LoginClient() {
         </div>
         <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-forest via-forest/95 to-transparent" />
         <div className="absolute bottom-10 left-10 right-10">
-          <Star className="mb-6 h-8 w-8 animate-spin-slow text-butter" />
           <p className="font-display text-5xl leading-[1.05]">
             “My wardrobe is finally <span className="italic text-butter">all things I love.</span>”
           </p>

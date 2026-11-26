@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Instagram, Linkedin, Twitter } from "lucide-react";
-import { Logo, Squiggle, Star } from "./doodles";
+import { Logo, Squiggle } from "./doodles";
 
 export function Footer() {
   return (
@@ -45,7 +45,6 @@ export function Footer() {
       <div aria-hidden className="pointer-events-none select-none whitespace-nowrap text-center font-display text-[22vw] leading-[.75] text-cream/[.06]">
         Re<span className="italic">Wear</span>
       </div>
-      <Star className="absolute right-[8%] top-16 h-10 w-10 animate-spin-slow text-terracotta" />
     </footer>
   );
 }

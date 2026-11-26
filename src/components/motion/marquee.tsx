@@ -15,9 +15,9 @@ export function Marquee({ words, className, reverse }: { words: string[]; classN
     </div>
   );
   return (
-    <div className={cn("group relative flex overflow-hidden py-6", className)} aria-label={words.join(", ")} role="marquee">
-      <div className={cn("flex w-max animate-marquee group-hover:[animation-play-state:paused]", reverse && "[animation-direction:reverse]")} aria-hidden>
-        {row}
+    <div className={cn("relative flex overflow-hidden py-6", className)} aria-label={words.join(", ")}>
+      {/* static strip (no scrolling animation) */}
+      <div className={cn("flex w-max", reverse && "-translate-x-1/4")} aria-hidden>
         {row}
       </div>
     </div>

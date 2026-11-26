@@ -1,56 +1,39 @@
 "use client";
 import Link from "next/link";
-import { motion, useMotionValue, useSpring, useTransform, type MotionValue } from "framer-motion";
+import { motion } from "framer-motion";
 import { ArrowRight, Sparkles } from "lucide-react";
-import { useEffect } from "react";
 import { MaskText } from "@/components/motion/reveal";
 import { Magnetic } from "@/components/motion/magnetic";
 import { Marquee } from "@/components/motion/marquee";
-import { Arrow, Circle, Sparkle, Star } from "@/components/layout/doodles";
+import { Arrow, Circle } from "@/components/layout/doodles";
 import { Button } from "@/components/ui/button";
 import { ModeChip } from "@/components/items/badges";
 import { itemById } from "@/lib/mock";
 import { cn, inr } from "@/lib/utils";
 
 const FLOATERS = [
-  { id: "i01", className: "left-[2%] top-[18%] w-40 md:w-52 -rotate-6", depth: 30 },
-  { id: "i06", className: "right-[3%] top-[12%] w-44 md:w-60 rotate-6", depth: 50 },
-  { id: "i03", className: "left-[8%] bottom-[6%] w-36 md:w-44 rotate-3 hidden sm:block", depth: 60 },
-  { id: "i21", className: "right-[10%] bottom-[2%] w-36 md:w-48 -rotate-3 hidden sm:block", depth: 40 },
+  { id: "i01", className: "left-[2%] top-[18%] w-40 md:w-52 -rotate-6" },
+  { id: "i06", className: "right-[3%] top-[12%] w-44 md:w-60 rotate-6" },
+  { id: "i03", className: "left-[8%] bottom-[6%] w-36 md:w-44 rotate-3 hidden sm:block" },
+  { id: "i21", className: "right-[10%] bottom-[2%] w-36 md:w-48 -rotate-3 hidden sm:block" },
 ];
 
-function Floater({ id, className, depth, mx, my, i }: { id: string; className: string; depth: number; mx: MotionValue<number>; my: MotionValue<number>; i: number }) {
+function Floater({ id, className }: { id: string; className: string }) {
   const item = itemById(id)!;
-  const x = useTransform(mx, (v) => v * depth);
-  const y = useTransform(my, (v) => v * depth);
   return (
-    <motion.div className={cn("absolute z-0 hidden md:block", className)} style={{ x, y }} initial={{ opacity: 0, scale: 0.7, y: 60 }} animate={{ opacity: 1, scale: 1, y: 0 }} transition={{ duration: 1.1, delay: 0.6 + i * 0.12, ease: [0.22, 1, 0.36, 1] }}>
-      <Link href={`/item/${item.id}`} data-cursor="view" className="block animate-float overflow-hidden rounded-3xl bg-card p-2 shadow-[0_30px_60px_-20px_rgba(31,61,43,.35)] ring-1 ring-forest/5" style={{ animationDelay: `${i * 0.8}s` }}>
+    <div className={cn("absolute z-0 hidden md:block", className)}>
+      <Link href={`/item/${item.id}`} className="block overflow-hidden rounded-3xl bg-card p-2 shadow-[0_30px_60px_-20px_rgba(31,61,43,.35)] ring-1 ring-forest/5">
         <img src={item.images[0]} alt={item.title} className="aspect-[4/5] w-full rounded-2xl object-cover" />
         <div className="flex items-center justify-between gap-2 px-1.5 pb-1 pt-2">
           <ModeChip mode={item.mode} className="!px-2 !py-0.5 text-[10px]" />
           <span className="text-xs font-semibold">{item.mode === "resell" ? inr(item.price!) : item.mode === "swap" ? "Swap" : "Free"}</span>
         </div>
       </Link>
-    </motion.div>
+    </div>
   );
 }
 
 export function Hero() {
-  const rawX = useMotionValue(0);
-  const rawY = useMotionValue(0);
-  const mx = useSpring(rawX, { stiffness: 60, damping: 20 });
-  const my = useSpring(rawY, { stiffness: 60, damping: 20 });
-
-  useEffect(() => {
-    const onMove = (e: PointerEvent) => {
-      rawX.set(e.clientX / window.innerWidth - 0.5);
-      rawY.set(e.clientY / window.innerHeight - 0.5);
-    };
-    window.addEventListener("pointermove", onMove);
-    return () => window.removeEventListener("pointermove", onMove);
-  }, [rawX, rawY]);
-
   return (
     <section className="relative overflow-hidden pt-28 md:pt-32" aria-labelledby="hero-title">
       {/* organic blobs */}
@@ -58,8 +41,8 @@ export function Hero() {
       <div aria-hidden className="absolute -right-32 top-40 h-[420px] w-[420px] animate-blob bg-sage/50 blur-2xl [animation-delay:-5s] dark:bg-sage/10" />
 
       <div className="container relative min-h-[78vh] md:min-h-[86vh]">
-        {FLOATERS.map((f, i) => (
-          <Floater key={f.id} {...f} mx={mx} my={my} i={i} />
+        {FLOATERS.map((f) => (
+          <Floater key={f.id} id={f.id} className={f.className} />
         ))}
 
         <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center pt-10 text-center md:pt-20">
@@ -101,9 +84,6 @@ export function Hero() {
           </motion.div>
         </div>
 
-        <Star className="absolute left-[30%] top-[14%] hidden h-6 w-6 animate-spin-slow text-terracotta md:block" />
-        <Sparkle className="absolute right-[30%] top-[8%] hidden h-8 w-8 text-sage-700 md:block" />
-        <Star className="absolute bottom-[34%] left-[24%] hidden h-4 w-4 text-butter-700 md:block" />
       </div>
 
       <div className="relative z-10 -rotate-2 bg-terracotta text-forest-950 shadow-[0_20px_40px_-20px_rgba(31,61,43,.4)]">

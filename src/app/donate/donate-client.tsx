@@ -10,7 +10,7 @@ import { EmptyState } from "@/components/layout/empty-state";
 import { Button } from "@/components/ui/button";
 import { Input, Label, Select } from "@/components/ui/input";
 import { FadeUp, MaskText } from "@/components/motion/reveal";
-import { Squiggle, Star } from "@/components/layout/doodles";
+import { Squiggle } from "@/components/layout/doodles";
 import { listItems, requestNgoPickup } from "@/lib/api";
 import { CITIES } from "@/lib/constants";
 import { NGOS } from "@/lib/mock";
@@ -120,7 +120,6 @@ export function DonateClient() {
                 </li>
               ))}
             </ul>
-            <Star className="absolute -right-2 top-0 h-8 w-8 animate-spin-slow text-butter" />
           </div>
 
           <div className="rounded-4xl bg-cream p-6 text-forest md:p-8">
